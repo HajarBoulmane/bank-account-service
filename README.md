@@ -154,6 +154,29 @@ The application runs by default on:
 http://localhost:8081
 ```
 
+## 📸 Screenshots
+
+### 1. Swagger UI – REST API Documentation
+Interactive documentation for exploring and testing the available REST API endpoints.
+
+![Swagger UI](screenshots/01-swagger-ui.png)
+
+### 2. REST API – Bank Accounts
+Example of retrieving bank account information through a REST API request.
+
+![REST API](screenshots/02-rest-api.png)
+
+### 3. GraphQL API
+Example of executing GraphQL queries to retrieve bank account information.
+
+![GraphQL](screenshots/03-graphql.png)
+
+### 4. H2 Database Console
+Database visualization showing the bank account tables and stored records.
+
+![H2 Database](screenshots/04-h2-database.png)
+
+
 ## Project Status
 
 This project is part of a learning project focused on Spring Boot, REST APIs, GraphQL, JPA, and microservices architecture.
