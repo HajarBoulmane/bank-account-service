@@ -159,17 +159,17 @@ http://localhost:8081
 ### 1. Swagger UI – REST API Documentation
 Interactive documentation for exploring and testing the available REST API endpoints.
 
-![Swagger UI](screenshots/01-swagger-ui.png)
+![Swagger UI](screenshots/swagger.png)
 
 ### 2. REST API – Bank Accounts
 Example of retrieving bank account information through a REST API request.
 
-![REST API](screenshots/02-rest-api.png)
+![REST API](screenshots/rest.png)
 
 ### 3. GraphQL API
 Example of executing GraphQL queries to retrieve bank account information.
 
-![GraphQL](screenshots/03-graphql.png)
+![GraphQL](screenshots/graphql.png)
 
 ### 4. H2 Database Console
 Database visualization showing the bank account tables and stored records.
